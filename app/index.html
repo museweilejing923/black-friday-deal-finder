@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TrueDeal — Black Friday 2026 Deal Finder</title>
+<meta name="description" content="28 real Black Friday deals, each checked on Nov 27, 2026 at its store. Search and filter by category, store and discount, with an honest verdict on every deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="hero-inner">
+    <p class="eyebrow">BLACK FRIDAY &middot; NOV 27, 2026</p>
+    <h1>TrueDeal</h1>
+    <p class="tagline">Real Black Friday deals, checked today — with an honest verdict on every one.</p>
+    <dl class="stats" id="stats">
+      <div><dt>Deals checked</dt><dd id="stat-deals">–</dd></div>
+      <div><dt>Total savings</dt><dd id="stat-savings">–</dd></div>
+      <div><dt>Stores</dt><dd id="stat-stores">–</dd></div>
+      <div><dt>Last checked</dt><dd>Nov 27, 2026</dd></div>
+    </dl>
+  </div>
+</header>
+
+<main>
+  <section class="controls" aria-label="Search and filter deals">
+    <label class="search">
+      <span class="visually-hidden">Search deals</span>
+      <input id="q" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+    </label>
+    <div class="pills" id="categories" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store">
+          <option value="">All stores</option>
+        </select>
+      </label>
+      <label>Discount
+        <select id="minoff">
+          <option value="0">Any discount</option>
+          <option value="20">20% off or more</option>
+          <option value="30">30% off or more</option>
+          <option value="50">50% off or more</option>
+        </select>
+      </label>
+      <label>Sort
+        <select id="sort">
+          <option value="pct">Biggest % off</option>
+          <option value="save">Biggest $ saved</option>
+          <option value="price">Lowest price</option>
+          <option value="name">Name A–Z</option>
+        </select>
+      </label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section id="view" aria-live="polite"></section>
+
+  <section class="method">
+    <h2>How every deal was checked</h2>
+    <p>Each price on this page was read on <strong>November 27, 2026</strong> at the named store's own Black Friday release or in a deals roundup that names the store (9to5Toys, GamesRadar, TopSave, Yahoo Shopping). The “checked” line on every card says when it was seen and where. Prices move daily — open the store link before you buy.</p>
+    <ul class="verdict-key">
+      <li><span class="pill new-low">NEW LOW</span> At or below the lowest price reported this season.</li>
+      <li><span class="pill strong">STRONG</span> 30% or more off the real list price.</li>
+      <li><span class="pill good">GOOD</span> 20–29% off the real list price.</li>
+      <li><span class="pill modest">MODEST</span> Under 20% off. A real cut, but a small one.</li>
+    </ul>
+    <p class="fineprint">Store links go to that store's listing for the product. TrueDeal is not affiliated with any store. This page loads no network resources: every deal lives in its own files.</p>
+  </section>
+</main>
+
+<footer>
+  <p>TrueDeal · Black Friday 2026 · All prices in USD, checked Nov 27, 2026.</p>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
